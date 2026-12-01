@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Bohol Paradise Resort | Tropical Resort Website Demo
+    </title>
+
+    <meta name="description"
+          content="A fictional tropical resort website
+          showcasing responsive web design, room
+          accommodations, amenities, and an interactive
+          booking cost calculator.">
+
+    <meta name="author" content="Ramwell Harvee T. Billones">
+
+    <meta name="theme-color" content="#12372a">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" type="image/svg+xml" href="./images/favicon.svg?v=2">
+
+</head>
+
+<body>
+
+   <header class="header">
+
+    <a href="#home" class="logo">
+        BOHOL <span>PARADISE</span>
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-controls="navbar"
+        aria-expanded="false">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <nav class="navbar" id="navbar">
+
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#amenities">Amenities</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+    <a href="#contact" class="nav-button">
+        Inquire Now
+    </a>
+
+</header>
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="subtitle">
+                    YOUR TROPICAL ESCAPE
+                </span>
+
+                <h1>
+                    Discover Your
+                    <br>
+                    Own Paradise
+                </h1>
+
+                <p>
+                    Experience peaceful surroundings,
+                    exceptional comfort, and unforgettable
+                    moments in beautiful Bohol.
+                </p>
+
+                <a href="#rooms" class="primary-button">
+                    Explore Our Rooms
+                </a>
+
+            </div>
+
+        </section>
+
+        <section class="about" id="about">
+
+            <span class="section-label">
+                WELCOME TO PARADISE
+            </span>
+
+            <h2>Escape the Ordinary</h2>
+
+            <p>
+                Discover a relaxing getaway surrounded
+                by nature, breathtaking beaches, and
+                authentic Filipino hospitality.
+                Your perfect vacation begins here.
+            </p>
+
+        </section>
+
+        <section class="rooms" id="rooms">
+
+    <span class="section-label">
+        REST AND RELAX
+    </span>
+
+    <h2>Our Accommodations</h2>
+
+    <p class="section-description">
+        Find the perfect space for your tropical getaway.
+    </p>
+
+    <div class="room-grid">
+
+        <!-- Standard Room -->
+
+        <article class="room-card">
+
+            <img src="images/standard.jpg"
+                 alt="Standard Room"
+                 loading="lazy">
+
+            <div class="room-content">
+
+                <h3>Standard Room</h3>
+
+                <p class="room-price">
+                    ₱1,500 <span>/ night</span>
+                </p>
+
+                <p>
+                    A comfortable retreat for solo
+                    travelers and couples.
+                </p>
+
+                <div class="room-features">
+                    <span>2 Guests</span>
+                    <span>1 Queen Bed</span>
+                    <span>Wi-Fi</span>
+                </div>
+
+                <a href="#contact"
+   class="room-button"
+   data-room="standard">
+    Inquire Now
+</a>
+            </div>
+
+        </article>
+
+        <!-- Deluxe Room -->
+
+        <article class="room-card">
+
+            <img src="images/deluxe.jpg"
+                 alt="Deluxe Room"
+                 loading="lazy">
+
+            <div class="room-content">
+
+                <h3>Deluxe Room</h3>
+
+                <p class="room-price">
+                    ₱2,500 <span>/ night</span>
+                </p>
+
+                <p>
+                    Experience elevated comfort
+                    with elegant interiors.
+                </p>
+
+                <div class="room-features">
+                    <span>2 Guests</span>
+                    <span>1 King Bed</span>
+                    <span>Wi-Fi</span>
+                </div>
+
+                <a href="#contact"
+   class="room-button"
+   data-room="deluxe">
+    Inquire Now
+</a>
+
+            </div>
+
+        </article>
+
+        <!-- Family Room -->
+
+        <article class="room-card">
+
+            <img src="images/family.jpg"
+                 alt="Family Room"
+                 loading="lazy">
+
+            <div class="room-content">
+
+                <h3>Family Room</h3>
+
+                <p class="room-price">
+                    ₱3,500 <span>/ night</span>
+                </p>
+
+                <p>
+                    Spacious accommodations for
+                    memorable family vacations.
+                </p>
+
+                <div class="room-features">
+                    <span>4 Guests</span>
+                    <span>2 Queen Beds</span>
+                    <span>Wi-Fi</span>
+                </div>
+
+                <a href="#contact"
+   class="room-button"
+   data-room="family">
+    Inquire Now
+</a>
+          
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+<section class="amenities" id="amenities">
+
+    <span class="section-label">
+        ENJOY YOUR STAY
+    </span>
+
+    <h2>Resort Amenities</h2>
+
+    <p class="section-description">
+        Everything you need for a relaxing vacation.
+    </p>
+
+    <div class="amenities-grid">
+
+        <div class="amenity">
+            <i data-lucide="waves" aria-hidden="true"></i>
+            <h3>Swimming Pool</h3>
+            <p>Relax and refresh under the tropical sun.</p>
+        </div>
+
+        <div class="amenity">
+            <i data-lucide="wifi" aria-hidden="true"></i>
+            <h3>Free Wi-Fi</h3>
+            <p>Stay connected throughout your visit.</p>
+        </div>
+
+        <div class="amenity">
+            <i data-lucide="utensils" aria-hidden="true"></i>
+            <h3>Restaurant</h3>
+            <p>Enjoy delicious local and international meals.</p>
+        </div>
+
+        <div class="amenity">
+            <i data-lucide="umbrella" aria-hidden="true"></i>
+            <h3>Beach Access</h3>
+            <p>Experience beautiful tropical surroundings.</p>
+        </div>
+
+        <div class="amenity">
+            <i data-lucide="car" aria-hidden="true"></i>
+            <h3>Free Parking</h3>
+            <p>Convenient parking for our guests.</p>
+        </div>
+
+        <div class="amenity">
+            <i data-lucide="snowflake" aria-hidden="true"></i>
+            <h3>Air Conditioning</h3>
+            <p>Stay comfortable in every room.</p>
+        </div>
+
+    </div>
+
+</section>
+<section class="gallery" id="gallery">
+
+    <span class="section-label">
+        EXPLORE PARADISE
+    </span>
+
+    <h2>A Glimpse of Your Getaway</h2>
+
+    <p class="section-description">
+        Discover the beauty that awaits you.
+    </p>
+
+    <div class="gallery-grid">
+
+        <img src="images/gallery1.jpg"
+             alt="Resort swimming pool"
+             loading="lazy">
+
+        <img src="images/gallery2.jpg"
+             alt="Tropical beach"
+             loading="lazy">
+
+        <img src="images/gallery3.jpg"
+             alt="Resort restaurant"
+             loading="lazy">
+
+        <img src="images/gallery4.jpg"
+             alt="Resort exterior"
+             loading="lazy">
+
+    </div>
+
+</section>
+
+     <section class="contact" id="contact">
+
+    <span class="contact-label">
+        PLAN YOUR STAY
+    </span>
+
+    <h2>Your Paradise Awaits</h2>
+
+    <p>
+        Plan your tropical getaway and calculate
+        your estimated accommodation cost.
+    </p>
+
+    <form class="booking-form" id="booking-form">
+
+        <h3>Booking Inquiry</h3>
+
+        <p class="form-note">
+            Portfolio demonstration only.
+            No reservation will be submitted.
+        </p>
+
+        <div class="form-grid">
+
+            <div class="form-group full-width">
+
+                <label for="room-type">Room Type</label>
+
+                <select id="room-type" required>
+
+                    <option value="">Select a room</option>
+
+                    <option value="standard">
+                        Standard Room — ₱1,500/night
+                    </option>
+
+                    <option value="deluxe">
+                        Deluxe Room — ₱2,500/night
+                    </option>
+
+                    <option value="family">
+                        Family Room — ₱3,500/night
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="check-in">Check-in</label>
+
+                <input type="date"
+                       id="check-in"
+                       required>
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="check-out">Check-out</label>
+
+                <input type="date"
+                       id="check-out"
+                       required>
+
+            </div>
+
+            <div class="form-group full-width">
+
+                <label for="guests">Number of Guests</label>
+
+                <select id="guests" required>
+                    <option value="">Select guests</option>
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                </select>
+
+            </div>
+
+        </div>
+
+        <button type="submit" class="booking-button">
+            Calculate My Stay
+        </button>
+
+        <div class="booking-result"
+             id="booking-result"
+             role="status"
+             aria-live="polite"></div>
+
+    </form>
+
+    <p class="contact-location">
+        Guindulman, Bohol, Philippines
+    </p>
+
+</section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Bohol Paradise Resort</p>
+        <p>Fictional portfolio demonstration.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
